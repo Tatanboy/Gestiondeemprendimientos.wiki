@@ -16,7 +16,9 @@ RQ12 | Registrar oportunidades de ventas y su estado. | Usuario | Emprendedor
 RQ13 | Proporcionar herramientas de análisis para evaluar progreso, rendimiento financiero y eficiencia operativa. | Sistema | Desarrollador
 RQ14 | Generar reportes personalizados. | Sistema | Desarrollador
 RQ15 | Integrar un sistema de mensajería interna para la comunicación. | Sistema | Desarrollador
-RQ16 | Utilizar foros y espacios de discusión para compartir ideas y colaborar en tiempo real.
+RQ16 | Utilizar foros y espacios de discusión para compartir ideas y colaborar en tiempo real. | Usuario | Emprendedor
+
+
 
 ### Requerimientos No Funcionales
 Código | Descripción | Responsable | Rol Asociado

@@ -13,7 +13,7 @@ RQ05 | Posibilidad de asignar tareas a los miembros del equipo con fechas de ven
  | Desarrollador | Docente
 |  | 3. Planificación Financiera: |
 RQ06 |  El sistema debe permitir la creación de presupuestos para cada proyecto, incluyendo ingresos proyectados, gastos estimados, y seguimiento de la ejecución financiera.
-   - Se debe generar informes financieros que muestren el rendimiento económico del proyecto.| Desarrollador | Docente
+RQ07 | - Se debe generar informes financieros que muestren el rendimiento económico del proyecto.| Desarrollador | Docente
 |  | 4. Seguimiento de Inversiones:|
 RQ07 |Permitir a los emprendedores registrar y gestionar las inversiones recibidas, incluyendo el nombre del inversor, monto invertido, fecha de inversión, y tipo de inversión (capital semilla, capital de riesgo, etc.). | Desarrollador | Docente
 |  | 5. Gestión de Clientes y Ventas:|

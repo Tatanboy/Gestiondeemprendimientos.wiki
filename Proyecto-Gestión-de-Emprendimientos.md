@@ -1,23 +1,31 @@
-
-
-Requerimiento | Descripción | Usuario Funcional | ROL
+### Requerimientos Funcionales
+Código | Descripción | Responsable | Rol Asociado
 -- | -- | -- | --
-|  | 1. Gestión de Emprendedores: |
-RQ01 |El sistema debe permitir a los usuarios registrar emprendedores con sus datos básicos: nombre, apellido, correo electrónico, número de teléfono , Nombre de emprendimiento y perfil en redes sociales. | Desarrollador | Docente
-RQ02 |Cada emprendedor debe tener un perfil detallado que incluya su experiencia, habilidades, y áreas de interés.| Desarrollador | Docente
-|  | 2. Gestión de Proyectos:|
-RQ03 |El sistema debe permitir la creación, edición, y eliminación de proyectos de emprendimiento. | Desarrollador | Docente
-RQ04 |Cada proyecto debe incluir detalles como nombre del proyecto, descripción, objetivos, etapa actual (idea, prototipo, lanzamiento), y los emprendedores asociados  | Desarrollador | Docente
-RQ05 |Posibilidad de asignar tareas a los miembros del equipo con fechas de vencimiento y estados de progreso.| Desarrollador | Docente
-|  | 3. Planificación Financiera: |
-RQ06 |El sistema debe permitir la creación de presupuestos para cada proyecto, incluyendo ingresos proyectados, gastos estimados, y seguimiento de la ejecución financiera.| Desarrollador | Docente
-RQ07 |Se debe generar informes financieros que muestren el rendimiento económico del proyecto.| Desarrollador | Docente
-|  | 4. Seguimiento de Inversiones:|
-RQ08 |Permitir a los emprendedores registrar y gestionar las inversiones recibidas, incluyendo el nombre del inversor, monto invertido, fecha de inversión, y tipo de inversión (capital semilla, capital de riesgo, etc.). | Desarrollador | Docente
-|  | 5. Gestión de Clientes y Ventas:|
-RQ09 |El sistema debe permitir registrar clientes potenciales y actuales, incluyendo detalles de contacto y relación con el proyecto.| Desarrollador | Docente
-RQ10 | Permitir registrar oportunidades de ventas, su estado (en negociación, cerrado, perdido) y la fecha estimada de cierre. | Desarrollador | Docente
-RQ10 | | Desarrollador | Docente
-RQ11 | | Desarrollador | Docente
+RQ01 | Permitir el registro de emprendedores con sus datos básicos. | Sistema | Desarrollador
+RQ02 | El emprendedor registra su perfil con nombre, apellido, correo electrónico, número de teléfono, nombre del emprendimiento y redes sociales. | Usuario | Emprendedor
+RQ03 | Completar su perfil detallado (experiencia, habilidades, áreas de interés). | Usuario | Emprendedor
+RQ04 | Crear, editar y eliminar proyectos de emprendimiento. | Usuario | Emprendedor
+RQ05 | Asociar emprendedores con los proyectos creados. | Sistema | Desarrollador
+RQ06 | Asignar tareas a los miembros del equipo con fechas de vencimiento y estados de progreso. | Usuario | Emprendedor
+RQ07 | Crear presupuestos para cada proyecto, con ingresos proyectados, gastos estimados y seguimiento financiero. | Usuario | Emprendedor
+RQ08 | Generar informes financieros sobre el rendimiento del proyecto. | Sistema | Desarrollador
+RQ09 | Registrar y gestionar inversiones recibidas. | Usuario | Emprendedor
+RQ10 | Generar reportes de inversión que muestren el estado actual de la financiación. | Sistema | Desarrollador
+RQ11 | Registrar clientes potenciales y actuales. | Usuario | Emprendedor
+RQ12 | Registrar oportunidades de ventas y su estado. | Usuario | Emprendedor
+RQ13 | Proporcionar herramientas de análisis para evaluar progreso, rendimiento financiero y eficiencia operativa. | Sistema | Desarrollador
+RQ14 | Generar reportes personalizados. | Sistema | Desarrollador
+RQ15 | Integrar un sistema de mensajería interna para la comunicación. | Sistema | Desarrollador
+RQ16 | Utilizar foros y espacios de discusión para compartir ideas y colaborar en tiempo real.
 
+### Requerimientos No Funcionales
+Código | Descripción | Responsable | Rol Asociado
+-- | -- | -- | --
+RQ17 | Implementar autenticación de usuarios y roles/permiso para controlar acceso. | Sistema | Desarrollador
+RQ18 | Encriptar todos los datos en reposo y en tránsito. | Sistema | Desarrollador
+RQ19 | Escalar el sistema horizontalmente para manejar un mayor número de usuarios y proyectos. | Sistema | Desarrollador
+RQ20 | Implementar arquitectura basada en microservicios. | Sistema | Desarrollador
+RQ21 | Proveer una interfaz intuitiva, accesible desde dispositivos móviles y de escritorio. | Sistema | Desarrollador
+RQ22 | Asegurar que el código esté bien documentado y seguir buenas prácticas. | Sistema | Desarrollador
+RQ23 | Implementar un sistema de control de versiones (Git). | Sistema | Desarrollador
 
